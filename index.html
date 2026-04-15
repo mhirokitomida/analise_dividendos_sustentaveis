@@ -278,8 +278,8 @@
 
         <div class="hero">
             <h1>Dividendos Sustentáveis: BESST vs Não-BESST</h1>
-            <p>Uma análise estatística da sustentabilidade da política de dividendos entre setores tradicionalmente pagadores e o restante do Ibovespa.</p>
-            <p>O projeto combina classificação fundamentalista, estatística inferencial e visualização interativa para investigar se o grupo BESST concentra mais empresas com dividendos sustentáveis.</p>
+            <p>Uma análise estatística da sustentabilidade da política de dividendos entre setores tradicionalmente pagadores e o restante da composição analisada do Ibovespa.</p>
+            <p>O projeto combina classificação fundamentalista, estatística inferencial e visualização interativa para avaliar se o grupo BESST concentra maior proporção de empresas com dividendos sustentáveis.</p>
 
             <div class="nav">
                 <a href="#introducao">Introdução</a>
@@ -299,18 +299,17 @@
             Este projeto investiga se empresas pertencentes ao grupo <b>BESST</b>
             — <b>Bancos, Energia, Saneamento, Seguros e Telecomunicações</b> —
             apresentam maior proporção de políticas <b>sustentáveis de dividendos</b>
-            quando comparadas às demais empresas do Ibovespa.
+            quando comparadas às demais empresas da composição analisada do Ibovespa.
         </p>
         <p>
-            A classificação de sustentabilidade foi construída com base em critérios de
-            consistência de pagamento, dividend yield, payout e comportamento do lucro líquido,
-            resultando em um <b>score de sustentabilidade</b> por empresa.
+            A classificação de sustentabilidade foi construída a partir de um <b>score próprio do projeto</b>,
+            baseado em critérios de consistência de pagamento, dividend yield, payout e comportamento do lucro líquido.
         </p>
 
         <div class="highlight-grid">
             <div class="highlight-card">
                 <span class="label">Universo analisado</span>
-                <div class="value">Empresas do Ibovespa com histórico completo</div>
+                <div class="value">Empresas da composição analisada do Ibovespa com histórico completo</div>
             </div>
             <div class="highlight-card">
                 <span class="label">Grupo BESST</span>
@@ -322,7 +321,7 @@
             </div>
             <div class="highlight-card">
                 <span class="label">Objetivo</span>
-                <div class="value">Testar se o BESST concentra mais pagadoras sustentáveis</div>
+                <div class="value">Avaliar se o BESST concentra maior proporção de pagadoras sustentáveis</div>
             </div>
         </div>
     </div>
@@ -336,7 +335,8 @@
         </p>
         <p>
             O foco deste estudo não é apenas identificar empresas que pagam dividendos,
-            mas sim empresas que sustentam essa política ao longo do tempo com respaldo econômico.
+            mas sim empresas que sustentam essa política ao longo do tempo com respaldo econômico,
+            dentro do critério de classificação adotado neste projeto.
         </p>
     </div>
 </section>
@@ -345,20 +345,20 @@
     <h2>Key Takeaways</h2>
     <div class="takeaways">
         <div class="takeaway-card">
-            <h3>Diferença econômica existe</h3>
+            <h3>Diferença descritiva existe</h3>
             <p>O grupo BESST apresentou maior proporção de empresas classificadas como sustentáveis do que o grupo Não-BESST.</p>
         </div>
         <div class="takeaway-card">
             <h3>Evidência não conclusiva</h3>
-            <p>Apesar da diferença visual e econômica, os testes estatísticos não indicaram significância ao nível de 5%.</p>
+            <p>Apesar da diferença observada, os testes estatísticos não indicaram significância ao nível de 5% nesta amostra.</p>
         </div>
         <div class="takeaway-card">
-            <h3>Efeito não trivial</h3>
-            <p>O tamanho de efeito sugere associação de magnitude moderada, ainda que sem comprovação estatística forte.</p>
+            <h3>Efeito é limitado</h3>
+            <p>O tamanho de efeito sugere uma associação positiva, mas de magnitude pequena, e sem evidência estatística forte.</p>
         </div>
         <div class="takeaway-card">
-            <h3>Projeto robusto</h3>
-            <p>A análise combina abordagem descritiva, inferencial e teste empírico por permutação para evitar conclusões frágeis.</p>
+            <h3>Leitura mais robusta</h3>
+            <p>A análise combina abordagem descritiva, inferencial e teste empírico por permutação para reduzir o risco de conclusões frágeis.</p>
         </div>
     </div>
 </section>
@@ -404,8 +404,8 @@
         
 <div class="texto-livre">
     <p>
-        A análise foi conduzida sobre empresas do Ibovespa com histórico completo no período analisado,
-        garantindo comparabilidade temporal entre os ativos.
+        A análise foi conduzida sobre empresas da composição analisada do Ibovespa com histórico completo
+        no período considerado, buscando manter comparabilidade temporal entre os ativos utilizados no estudo.
     </p>
 
     <p>
@@ -414,8 +414,8 @@
     </p>
 
     <p>
-        A classificação de <b>pagadora sustentável de dividendos</b> foi construída a partir de um score,
-        considerando critérios como:
+        A classificação de <b>pagadora sustentável de dividendos</b> foi construída a partir de um
+        <b>score próprio do projeto</b>, considerando critérios como:
     </p>
 
     <ul>
@@ -432,10 +432,10 @@
 
     <ul>
         <li><b>Qui-quadrado</b> para testar independência entre grupo e classificação</li>
-        <li><b>Teste Exato de Fisher</b> para robustez em amostras pequenas</li>
+        <li><b>Teste Exato de Fisher</b> como verificação adicional em amostra relativamente pequena</li>
         <li><b>Teste de Permutação</b> com base na estatística qui-quadrado</li>
         <li><b>Cramér’s V</b> para medir tamanho de efeito</li>
-        <li><b>Odds Ratio</b> para interpretação econômica da diferença entre os grupos</li>
+        <li><b>Odds Ratio</b> para leitura econômica da diferença entre os grupos</li>
     </ul>
 </div>
 
@@ -611,7 +611,7 @@
       <td>BESST</td>
       <td>Financ e Outros / Interms Financs</td>
       <td>5</td>
-      <td>2.442</td>
+      <td>2.506</td>
     </tr>
     <tr>
       <td>CMIG4</td>
@@ -619,7 +619,7 @@
       <td>BESST</td>
       <td>Utilidade Públ / Energ Elétrica</td>
       <td>5</td>
-      <td>0.894</td>
+      <td>0.903</td>
     </tr>
     <tr>
       <td>CPFE3</td>
@@ -627,7 +627,7 @@
       <td>BESST</td>
       <td>Utilidade Públ / Energ Elétrica</td>
       <td>5</td>
-      <td>0.333</td>
+      <td>0.365</td>
     </tr>
     <tr>
       <td>ITUB4</td>
@@ -635,7 +635,7 @@
       <td>BESST</td>
       <td>Financ e Outros / Interms Financs</td>
       <td>4</td>
-      <td>8.018</td>
+      <td>8.125</td>
     </tr>
     <tr>
       <td>AXIA3</td>
@@ -643,7 +643,7 @@
       <td>BESST</td>
       <td>Utilidade Públ / Energ Elétrica</td>
       <td>4</td>
-      <td>4.206</td>
+      <td>4.538</td>
     </tr>
     <tr>
       <td>BBDC4</td>
@@ -651,7 +651,7 @@
       <td>BESST</td>
       <td>Financ e Outros / Interms Financs</td>
       <td>4</td>
-      <td>3.573</td>
+      <td>3.685</td>
     </tr>
     <tr>
       <td>SBSP3</td>
@@ -659,7 +659,7 @@
       <td>BESST</td>
       <td>Utilidade Públ / Água Saneamento</td>
       <td>4</td>
-      <td>3.561</td>
+      <td>3.653</td>
     </tr>
     <tr>
       <td>EQTL3</td>
@@ -667,7 +667,7 @@
       <td>BESST</td>
       <td>Utilidade Públ / Energ Elétrica</td>
       <td>4</td>
-      <td>1.856</td>
+      <td>1.957</td>
     </tr>
     <tr>
       <td>VIVT3</td>
@@ -675,7 +675,7 @@
       <td>BESST</td>
       <td>Telecomunicação</td>
       <td>4</td>
-      <td>1.102</td>
+      <td>1.062</td>
     </tr>
     <tr>
       <td>BBSE3</td>
@@ -683,7 +683,7 @@
       <td>BESST</td>
       <td>Financ e Outros / Previd  Seguros</td>
       <td>4</td>
-      <td>0.801</td>
+      <td>0.764</td>
     </tr>
     <tr>
       <td>TIMS3</td>
@@ -691,7 +691,7 @@
       <td>BESST</td>
       <td>Telecomunicação</td>
       <td>4</td>
-      <td>0.788</td>
+      <td>0.761</td>
     </tr>
     <tr>
       <td>ISAE4</td>
@@ -699,7 +699,7 @@
       <td>BESST</td>
       <td>Utilidade Públ / Energ Elétrica</td>
       <td>4</td>
-      <td>0.421</td>
+      <td>0.433</td>
     </tr>
     <tr>
       <td>CXSE3</td>
@@ -707,7 +707,7 @@
       <td>BESST</td>
       <td>Financ e Outros / Previd  Seguros</td>
       <td>4</td>
-      <td>0.413</td>
+      <td>0.411</td>
     </tr>
     <tr>
       <td>SANB11</td>
@@ -715,7 +715,7 @@
       <td>BESST</td>
       <td>Financ e Outros / Interms Financs</td>
       <td>4</td>
-      <td>0.410</td>
+      <td>0.401</td>
     </tr>
     <tr>
       <td>CSMG3</td>
@@ -723,7 +723,7 @@
       <td>BESST</td>
       <td>Utilidade Públ / Água Saneamento</td>
       <td>4</td>
-      <td>0.397</td>
+      <td>0.378</td>
     </tr>
     <tr>
       <td>PSSA3</td>
@@ -731,7 +731,7 @@
       <td>BESST</td>
       <td>Financ e Outros / Previd  Seguros</td>
       <td>4</td>
-      <td>0.333</td>
+      <td>0.329</td>
     </tr>
     <tr>
       <td>VALE3</td>
@@ -739,7 +739,7 @@
       <td>Não-BESST</td>
       <td>Mats Básicos / Mineração</td>
       <td>5</td>
-      <td>11.239</td>
+      <td>11.312</td>
     </tr>
     <tr>
       <td>ITSA4</td>
@@ -747,7 +747,7 @@
       <td>Não-BESST</td>
       <td>Financ e Outros / Holdings Divers</td>
       <td>5</td>
-      <td>3.039</td>
+      <td>3.075</td>
     </tr>
     <tr>
       <td>BRAP4</td>
@@ -755,7 +755,7 @@
       <td>Não-BESST</td>
       <td>Mats Básicos / Mineração</td>
       <td>5</td>
-      <td>0.216</td>
+      <td>0.222</td>
     </tr>
     <tr>
       <td>PETR4</td>
@@ -763,7 +763,7 @@
       <td>Não-BESST</td>
       <td>Petróleo/ Gás e Biocombustíveis</td>
       <td>4</td>
-      <td>7.915</td>
+      <td>7.335</td>
     </tr>
     <tr>
       <td>WEGE3</td>
@@ -771,7 +771,7 @@
       <td>Não-BESST</td>
       <td>Bens Indls / Máqs e Equips</td>
       <td>4</td>
-      <td>2.758</td>
+      <td>2.678</td>
     </tr>
     <tr>
       <td>ABEV3</td>
@@ -779,7 +779,7 @@
       <td>Não-BESST</td>
       <td>Cons N Cíclico / Bebidas</td>
       <td>4</td>
-      <td>2.421</td>
+      <td>2.359</td>
     </tr>
     <tr>
       <td>RENT3</td>
@@ -787,7 +787,7 @@
       <td>Não-BESST</td>
       <td>Diversos</td>
       <td>4</td>
-      <td>1.689</td>
+      <td>1.731</td>
     </tr>
     <tr>
       <td>VBBR3</td>
@@ -795,7 +795,7 @@
       <td>Não-BESST</td>
       <td>Petróleo/ Gás e Biocombustíveis</td>
       <td>4</td>
-      <td>1.368</td>
+      <td>1.378</td>
     </tr>
     <tr>
       <td>UGPA3</td>
@@ -803,7 +803,7 @@
       <td>Não-BESST</td>
       <td>Petróleo/ Gás e Biocombustíveis</td>
       <td>4</td>
-      <td>1.151</td>
+      <td>1.122</td>
     </tr>
     <tr>
       <td>RADL3</td>
@@ -811,7 +811,7 @@
       <td>Não-BESST</td>
       <td>Saúde/Comércio Distr.</td>
       <td>4</td>
-      <td>1.048</td>
+      <td>1.102</td>
     </tr>
     <tr>
       <td>GGBR4</td>
@@ -819,7 +819,7 @@
       <td>Não-BESST</td>
       <td>Mats Básicos / Sid Metalurgia</td>
       <td>4</td>
-      <td>0.909</td>
+      <td>0.948</td>
     </tr>
     <tr>
       <td>TOTS3</td>
@@ -827,15 +827,7 @@
       <td>Não-BESST</td>
       <td>Tec.Informação/Programas Servs</td>
       <td>4</td>
-      <td>0.687</td>
-    </tr>
-    <tr>
-      <td>LREN3</td>
-      <td>LOJAS RENNER</td>
-      <td>Não-BESST</td>
-      <td>Consumo Cíclico / Comércio</td>
-      <td>4</td>
-      <td>0.527</td>
+      <td>0.645</td>
     </tr>
     <tr>
       <td>ALOS3</td>
@@ -843,7 +835,15 @@
       <td>Não-BESST</td>
       <td>Financ e Outros / Explor Imóveis</td>
       <td>4</td>
-      <td>0.521</td>
+      <td>0.539</td>
+    </tr>
+    <tr>
+      <td>LREN3</td>
+      <td>LOJAS RENNER</td>
+      <td>Não-BESST</td>
+      <td>Consumo Cíclico / Comércio</td>
+      <td>4</td>
+      <td>0.534</td>
     </tr>
     <tr>
       <td>MULT3</td>
@@ -851,7 +851,7 @@
       <td>Não-BESST</td>
       <td>Financ e Outros / Explor Imóveis</td>
       <td>4</td>
-      <td>0.373</td>
+      <td>0.381</td>
     </tr>
     <tr>
       <td>CMIN3</td>
@@ -859,15 +859,7 @@
       <td>Não-BESST</td>
       <td>Mats Básicos / Mineração</td>
       <td>4</td>
-      <td>0.295</td>
-    </tr>
-    <tr>
-      <td>HYPE3</td>
-      <td>HYPERA</td>
-      <td>Não-BESST</td>
-      <td>Saúde/Comércio Distr.</td>
-      <td>4</td>
-      <td>0.276</td>
+      <td>0.290</td>
     </tr>
     <tr>
       <td>GOAU4</td>
@@ -875,7 +867,15 @@
       <td>Não-BESST</td>
       <td>Mats Básicos / Sid Metalurgia</td>
       <td>4</td>
-      <td>0.266</td>
+      <td>0.275</td>
+    </tr>
+    <tr>
+      <td>HYPE3</td>
+      <td>HYPERA</td>
+      <td>Não-BESST</td>
+      <td>Saúde/Comércio Distr.</td>
+      <td>4</td>
+      <td>0.269</td>
     </tr>
     <tr>
       <td>CYRE3</td>
@@ -883,7 +883,7 @@
       <td>Não-BESST</td>
       <td>Consumo Cíclico/Constr Civil</td>
       <td>4</td>
-      <td>0.252</td>
+      <td>0.249</td>
     </tr>
     <tr>
       <td>CURY3</td>
@@ -891,7 +891,7 @@
       <td>Não-BESST</td>
       <td>Consumo Cíclico/Constr Civil</td>
       <td>4</td>
-      <td>0.213</td>
+      <td>0.203</td>
     </tr>
     <tr>
       <td>POMO4</td>
@@ -899,7 +899,7 @@
       <td>Não-BESST</td>
       <td>Bens Indls / Mat Transporte</td>
       <td>4</td>
-      <td>0.166</td>
+      <td>0.175</td>
     </tr>
     <tr>
       <td>DIRR3</td>
@@ -907,7 +907,7 @@
       <td>Não-BESST</td>
       <td>Consumo Cíclico/Constr Civil</td>
       <td>4</td>
-      <td>0.160</td>
+      <td>0.167</td>
     </tr>
     <tr>
       <td>YDUQ3</td>
@@ -915,7 +915,7 @@
       <td>Não-BESST</td>
       <td>Diversos</td>
       <td>4</td>
-      <td>0.113</td>
+      <td>0.108</td>
     </tr>
     <tr>
       <td>VAMO3</td>
@@ -923,7 +923,7 @@
       <td>Não-BESST</td>
       <td>Diversos</td>
       <td>4</td>
-      <td>0.059</td>
+      <td>0.066</td>
     </tr>
   </tbody>
 </table>
@@ -988,17 +988,17 @@
     </p>
 
     <p>
-        No entanto, os testes estatísticos indicaram que essa diferença não foi significativa ao nível
-        tradicional de 5%. Em outras palavras, há um <b>sinal econômico relevante</b>, mas a evidência
-        estatística disponível nesta amostra não é suficiente para afirmar com alta confiança que a
-        associação observada não ocorreu por acaso.
+        No entanto, os testes estatísticos aplicados não indicaram significância ao nível tradicional
+        de 5%. Em outras palavras, existe um <b>sinal descritivo e economicamente plausível</b>,
+        mas a evidência estatística disponível nesta amostra não é suficiente para afirmar com alta
+        confiança que a associação observada não ocorreu por acaso.
     </p>
 
     <p>
-        Ainda assim, medidas como o <b>Odds Ratio</b> e o <b>Cramér’s V</b> sugerem que a relação entre
-        pertencimento ao grupo BESST e sustentabilidade de dividendos não é desprezível, sendo coerente
-        com a hipótese econômica de que setores maduros e historicamente pagadores tendem a concentrar
-        empresas mais consistentes em sua política de distribuição.
+        Medidas como o <b>Odds Ratio</b> e o <b>Cramér’s V</b> apontam para uma associação positiva,
+        porém de magnitude limitada. Isso é coerente com a hipótese econômica de que setores maduros
+        e historicamente pagadores podem concentrar empresas mais consistentes em sua política de distribuição,
+        sem que isso se traduza, nesta amostra, em evidência estatística forte.
     </p>
 </div>
 
@@ -1012,12 +1012,12 @@
     <h2>Conclusão</h2>
 
     <p>
-        Este projeto mostrou que empresas do grupo <b>BESST</b> tendem a apresentar maior proporção de
-        políticas sustentáveis de dividendos do que empresas dos demais setores do Ibovespa.
+        Este projeto sugere que empresas do grupo <b>BESST</b> apresentaram maior proporção de
+        políticas sustentáveis de dividendos do que empresas dos demais setores da composição analisada do Ibovespa.
     </p>
 
     <p>
-        A diferença observada foi economicamente relevante e coerente com a intuição setorial,
+        A diferença observada foi economicamente plausível e coerente com a intuição setorial,
         mas não se mostrou estatisticamente significativa nos testes aplicados.
         Assim, os resultados devem ser interpretados como <b>evidência sugestiva, mas não conclusiva</b>.
     </p>
@@ -1030,11 +1030,11 @@
 
     <h3>Principais aprendizados</h3>
     <ul>
-        <li>Há diferença visual e econômica entre BESST e Não-BESST.</li>
+        <li>Há diferença descritiva entre BESST e Não-BESST.</li>
         <li>Os testes estatísticos não forneceram evidência conclusiva ao nível de 5%.</li>
-        <li>O tamanho de efeito sugere associação não trivial.</li>
-        <li>O uso conjunto de Qui-quadrado, Fisher e Permutação fortaleceu a robustez da análise.</li>
-        <li>O score de sustentabilidade permitiu diferenciar “empresa que paga” de “empresa que sustenta”.</li>
+        <li>O tamanho de efeito sugere uma associação positiva, porém pequena.</li>
+        <li>O uso conjunto de Qui-quadrado, Fisher e Permutação ampliou a robustez da leitura estatística.</li>
+        <li>O score de sustentabilidade permitiu diferenciar “empresa que paga” de “empresa que sustenta”, dentro do critério adotado no projeto.</li>
     </ul>
 </div>
 
